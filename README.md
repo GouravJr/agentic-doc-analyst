@@ -41,11 +41,11 @@ User gives task
 │  Plan → Pick Tool → Execute → Reason    │
 │       ↑                    │            │
 │       └────────────────────┘            │
-│            (loops until done)            │
+│            (loops until done)           │
 │                                         │
 │  Available Tools:                       │
 │  ┌─────────────┐  ┌──────────────────┐  │
-│  │ read_document│  │ extract_data     │  │
+│  │ read_document│  │ extract_data    │  │
 │  └─────────────┘  └──────────────────┘  │
 │  ┌─────────────┐  ┌──────────────────┐  │
 │  │ search_docs │  │ compare_docs     │  │
